@@ -1,0 +1,8 @@
+# KiCad Lock Files
+*.lck
+
+# KiCad Backups
+*-backups/
+
+# Local History
+.history/
